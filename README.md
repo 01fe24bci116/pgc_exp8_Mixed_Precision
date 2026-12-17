@@ -233,11 +233,3 @@ Sanity matmul      : FP32 dtype=torch.float32, AMP dtype=torch.float16
 
 ## 19. Conclusion
 Automatic Mixed Precision (`torch.amp.autocast` + `torch.amp.GradScaler`) on the NVIDIA GeForce RTX 3050 delivers up to **1.68x steady-state training speedup** (**1.38x end-to-end 5-epoch speedup**), **61.29%–68.08% peak VRAM savings**, and **6,595 images/s** throughput at batch size 512 while achieving **99.35%** test accuracy—matching or exceeding FP32 convergence.
-
----
-
-## 20. References
-1. Micikevicius et al., *Mixed Precision Training*, ICLR 2018: https://arxiv.org/abs/1710.03740
-2. PyTorch Documentation, *Automatic Mixed Precision (`torch.amp`)*: https://pytorch.org/docs/stable/amp.html
-3. NVIDIA Deep Learning Performance Guide, *Training With Mixed Precision*: https://docs.nvidia.com/deeplearning/performance/mixed-precision-training/
-4. Reference Repository: https://github.com/Arihant-57/PGC-L9-Mixed-Precision-Training
